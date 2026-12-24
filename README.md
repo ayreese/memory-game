@@ -1,48 +1,39 @@
 # Memory Game
 
-Memory Game is a simple web-based game where players try to match pairs of cards with identical symbols.
+A card-matching game for one to four players, built with Next.js and TypeScript.
 
-## Demo
+**Play it:** https://memory-game-khaki-seven.vercel.app
 
-You can play the game online [here](https://memory-game-khaki-seven.vercel.app).
+## Features
 
-Technologies Used
+- 1 to 4 players taking turns, with a score for each
+- 4x4 or 6x6 grid
+- Icon or number themes
+- Game state saved in the browser with a custom `useLocalStorage` hook
+- Results screen that ranks players and handles ties
 
-The game is built using the following technologies:
+## How to play
 
-* HTML
-* CSS
-* JavaScript
-* React
+1. Pick a theme, the number of players and a grid size, then start the game.
+2. Flip two cards. A match scores a point; a miss ends your turn.
+3. The game ends when every pair is found. The most pairs wins.
 
+## Built with
 
-## How to Play
+- Next.js, React and TypeScript
+- SCSS modules
 
-Start the game by clicking on any card
-Keep clicking on the cards to find pairs with matching symbols
-The game ends when all pairs have been found
-Features
+## Run locally
 
-Score: Players receive one ponint for every pair. The game displays the player's score at the end of the game.
-
-Restart: Players can restart the game at any time by clicking on the restart button.
-
-Installation
-
-To run the game locally, follow these steps:
-```
-Clone the repository
+```bash
+git clone https://github.com/ayreese/memory-game.git
+cd memory-game
 npm install
 npm run dev
 ```
-Contributing
 
-If you would like to contribute to the development of this game, feel free to fork the repository and submit a pull request with your changes.
+Then open http://localhost:3000.
 
-License
+## License
 
-This project is licensed under the MIT License.
-
-
-
-
+MIT
